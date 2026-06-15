@@ -1,0 +1,6 @@
+{
+  "name": "ASET ТОНИРОВКА Аркалык",
+  "description": "Премиум детейлинг-центр в Аркалыке. Профессиональная тонировка, бронепленка, полировка фар и установка Bi-LED линз с гарантией качества.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
